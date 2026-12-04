@@ -19,6 +19,7 @@ locals {
 
   bonus_elettrodomestici_2025_id = "68dd003ccce8c534d1da22bc"
   bonus_decoder_2026_id          = "69e0fa95e21efa516c7b8dec"
+  bonus_valore_2027_id           = "6b080982eb902584cac87ba1"
 
 
   ### 🔑 Key Vault
